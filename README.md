@@ -7,7 +7,7 @@ This repository provides a ready-to-use, T4-safe Google Colab notebook for runni
 **🚀 Run in Colab:** [Open Google Colab Notebook](https://colab.research.google.com/drive/1CryW-EHMOtutpYhkO4ffeL7aV2-EHynv?usp=sharing)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/salman02-12/Unlimited-SVG-in-Google-Colab/blob/main/Unlimited_SVG_CoinNoin.ipynb)
-[![Get Pro](https://img.shields.io/badge/Get%20Pro-PayPal-blue?logo=paypal)](https://www.paypal.com/ncp/payment/soon)
+[![Get Pro](https://img.shields.io/badge/Get%20Pro-PayPal-blue?logo=paypal)](https://www.paypal.com/ncp/payment/8YKGBR5AMZSCS)
 
 ---
 <img src="./thumbnail.png" width="100%" />
