@@ -2,7 +2,7 @@
 
 This repository provides a ready-to-use, T4-safe Google Colab notebook for running **Baidu Unlimited-SVG** (`baidu/Unlimited-SVG`). Convert raster images—including logos, icons, avatars, diagrams, CAD graphics, and photos—into clean, editable SVG vector files at full **2048×2048** resolution, complete with batch conversion, side-by-side previews, automatic padding cropping, and one-click SVG/ZIP downloads on a free Google Colab T4 GPU.
 
-**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=soon)
+**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=rZSmsdhXUug)
 
 **🚀 Run in Colab:** [Open Google Colab Notebook](https://colab.research.google.com/drive/1CryW-EHMOtutpYhkO4ffeL7aV2-EHynv?usp=sharing)
 
